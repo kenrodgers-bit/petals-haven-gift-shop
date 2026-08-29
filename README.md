@@ -1,20 +1,33 @@
-<div align="center">
-<img width="1200" height="475" alt="GHBanner" src="https://ai.google.dev/static/site-assets/images/share-ais-513315318.png" />
-</div>
+# Petals Haven Gift Shop
 
-# Run and deploy your AI Studio app
+Created and maintained by **RgDev**.
 
-This contains everything you need to run your app locally.
+An e-commerce platform built for Petals Haven Gift Shop.
 
-View your app in AI Studio: https://ai.studio/apps/f18f589c-87e4-405f-aa83-0e434d5841c7
+---
 
-## Run Locally
+## Deploying to Vercel
 
-**Prerequisites:**  Node.js
+1. **Push your code to GitHub** (or GitLab/Bitbucket).
+2. Log in to your [Vercel Dashboard](https://vercel.com/) and click **Add New > Project**.
+3. Import your repository.
+4. Configure the project environment variables (see below) before clicking **Deploy**.
 
+---
 
-1. Install dependencies:
-   `npm install`
-2. Set the `GEMINI_API_KEY` in [.env.local](.env.local) to your Gemini API key
-3. Run the app:
-   `npm run dev`
+## Setting Up Supabase
+
+### 1. Create a Supabase Project
+1. Go to [Supabase](https://supabase.com/) and sign in.
+2. Click **New Project**, fill in your project details, and set a database password.
+
+### 2. Retrieve API Credentials
+1. In your Supabase project dashboard, navigate to **Project Settings > API**.
+2. Copy your **Project URL** and your **anon / public** key (and `service_role` key if required by your backend).
+
+### 3. Set Up Environment Variables
+Create a local `.env.local` file (and add these to your **Vercel Project Settings > Environment Variables**):
+
+```env
+NEXT_PUBLIC_SUPABASE_URL=[https://your-project-ref.supabase.co](https://your-project-ref.supabase.co)
+NEXT_PUBLIC_SUPABASE_ANON_KEY=your-anon-key
