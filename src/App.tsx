@@ -1,4 +1,5 @@
 import React, { useState, useEffect } from 'react';
+import { Analytics } from '@vercel/analytics/react';
 import { AuthProvider, useAuth } from './context/AuthContext';
 import { CartProvider } from './context/CartContext';
 import { StoreSettingsProvider } from './context/StoreSettingsContext';
@@ -195,6 +196,7 @@ export default function App() {
       <StoreSettingsProvider>
         <CartProvider>
           <ShopContent />
+          <Analytics />
         </CartProvider>
       </StoreSettingsProvider>
     </AuthProvider>
